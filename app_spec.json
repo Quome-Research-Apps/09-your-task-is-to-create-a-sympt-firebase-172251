@@ -1,0 +1,1 @@
+{"name": "09-your-task-is-to-create-a-sympt-firebase-172251", "spec": {"port": 8000, "containers": [{"image": "", "name": "09-your-task-is-to-create-a-sympt-firebase-172251", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
